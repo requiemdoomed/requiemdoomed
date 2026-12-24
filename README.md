@@ -66,8 +66,8 @@ I enjoy exploring unique ideas, tackling complex problems, and diving into resea
 </a>
 
 <br>
+</br>
 
-<br>
 <picture data-importer="pacman">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/requiemdoomed/requiemdoomed/pacman-output/galaga-contribution-graph-dark.svg?game=galaga">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/requiemdoomed/requiemdoomed/pacman-output/galaga-contribution-graph.svg?game=galaga">
