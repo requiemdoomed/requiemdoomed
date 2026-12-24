@@ -59,7 +59,7 @@ I enjoy exploring unique ideas, tackling complex problems, and diving into resea
 ## ⚡GitHub Stats:
 <a href="https://www.githubstats.tech">
   <img
-    width="100"
+    width="500"
     alt="requiemdoomed's GitHub Stats"
     src="https://www.githubstats.tech/api/card?username=requiemdoomed&theme=radical&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=1&show_contributed=1&show_year=0&show_top_repo=0&show_profile=0&show_top_percent=1&contrib_stars=1"
   />
