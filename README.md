@@ -41,7 +41,9 @@ I enjoy exploring unique ideas, tackling complex problems, and diving into resea
 <td width="33%" valign="top"><h3><a href="https://github.com/requiemdoomed/InLearn">InLearn</a></h3><p>A learning management system that brings together what students, instructors and administrators need in one place.</p><p><img src="./badges/InLearn-lang.svg" alt="top language" /> <img src="./badges/InLearn-stars.svg" alt="stars" /></p></td>
 </tr>
 <tr>  
-<td width="25%" valign="top"><h3><a href="https://github.com/requiemdoomed/FitCheck.AI">FitCheck.AI</a></h3><p>Get personalized outfits from your wardrobe based on weather and occasion, with ratings, insights, and AI outfit checking on a real model. </p><p><img src="./badges/FitCheck.AI-lang.svg" alt="top language" /> <img src="./badges/FitCheck.AI-stars.svg" alt="stars" /></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/requiemdoomed/FitCheck.AI">FitCheck.AI</a></h3><p>Get personalized outfits from your wardrobe based on weather and occasion, with ratings, insights, and AI outfit checking on a real model. </p><p><img src="./badges/FitCheck.AI-lang.svg" alt="top language" /> <img src="./badges/FitCheck.AI-stars.svg" alt="stars" /></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/requiemdoomed/S-Way">S-Way</a></h3><p>An intelligent AI-powered document authenticity and authorship analysis system. </p><p><img src="./badges/S-Way-lang.svg" alt="top language" /> <img src="./badges/S-Way-stars.svg" alt="stars" /></p></td>  
+<td width="33%" valign="top"><h3><a href="https://github.com/requiemdoomed/TestYourBrain">TestYourBrain</a></h3><p>Upload lecture slides, PDFs, Word documents or notes, and TestYourBrain turns them into a quiz. </p><p><img src="./badges/TestYourBrain-lang.svg" alt="top language" /> <img src="./badges/TestYourBrain-stars.svg" alt="stars" /></p></td>  
 </table>
 
 ## 🧬 Research Projects:
