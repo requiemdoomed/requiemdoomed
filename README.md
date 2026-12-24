@@ -36,9 +36,11 @@ I enjoy exploring unique ideas, tackling complex problems, and diving into resea
 
 <table width="100%">
 <tr>
-<td width="25%" valign="top"><h3><a href="https://github.com/requiemdoomed/PhyVision">PhyVision</a></h3><p>A deep-learning system that classifies body physique from a photo into one of four archetypes: Athletic, Normal, Obese and Skinny.</p><p><img src="./badges/PhyVision-lang.svg" alt="top language" /> <img src="./badges/PhyVision-stars.svg" alt="stars" /></p></td>
-<td width="25%" valign="top"><h3><a href="https://github.com/requiemdoomed/MateCheck">MateCheck</a></h3><p>Chess, played backwards. You begin with a king and a queen, and win when your whole army stands home again.</p><p><img src="./badges/MateCheck-lang.svg" alt="top language" /> <img src="./badges/MateCheck-stars.svg" alt="stars" /></p></td>
-<td width="25%" valign="top"><h3><a href="https://github.com/requiemdoomed/InLearn">InLearn</a></h3><p>A learning management system that brings together what students, instructors and administrators need in one place.</p><p><img src="./badges/InLearn-lang.svg" alt="top language" /> <img src="./badges/InLearn-stars.svg" alt="stars" /></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/requiemdoomed/PhyVision">PhyVision</a></h3><p>A deep-learning system that classifies body physique from a photo into one of four archetypes: Athletic, Normal, Obese and Skinny.</p><p><img src="./badges/PhyVision-lang.svg" alt="top language" /> <img src="./badges/PhyVision-stars.svg" alt="stars" /></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/requiemdoomed/MateCheck">MateCheck</a></h3><p>Chess, played backwards. You begin with a king and a queen, and win when your whole army stands home again.</p><p><img src="./badges/MateCheck-lang.svg" alt="top language" /> <img src="./badges/MateCheck-stars.svg" alt="stars" /></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/requiemdoomed/InLearn">InLearn</a></h3><p>A learning management system that brings together what students, instructors and administrators need in one place.</p><p><img src="./badges/InLearn-lang.svg" alt="top language" /> <img src="./badges/InLearn-stars.svg" alt="stars" /></p></td>
+</tr>
+<tr>  
 <td width="25%" valign="top"><h3><a href="https://github.com/requiemdoomed/FitCheck.AI">FitCheck.AI</a></h3><p>Get personalized outfits from your wardrobe based on weather and occasion, with ratings, insights, and AI outfit checking on a real model. </p><p><img src="./badges/FitCheck.AI-lang.svg" alt="top language" /> <img src="./badges/FitCheck.AI-stars.svg" alt="stars" /></p></td>
 </table>
 
