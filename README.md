@@ -24,16 +24,6 @@ I enjoy exploring unique ideas, tackling complex problems, and diving into resea
 
 <h2> 🔖 Selected works:</h2>
 
-<table width="300%">
-<tr>
-<td width="300%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=requiemdoomed&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F170825480%3Fu%3D8f860c435035781e63cc9003947e313592e587c6%26v%3D4&repos=requiemdoomed%2FPhyVision%2Crequiemdoomed%2FMateCheck%2Crequiemdoomed%2FInLearn%2Crequiemdoomed%2FFitCheck.AI&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=requiemdoomed&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F170825480%3Fu%3D8f860c435035781e63cc9003947e313592e587c6%26v%3D4&repos=requiemdoomed%2FPhyVision%2Crequiemdoomed%2FMateCheck%2Crequiemdoomed%2FInLearn%2Crequiemdoomed%2FFitCheck.AI&v=recruiter-projects-1&mode=dark" width="100%" alt="Swayam Shakya selected projects" />
-</picture>
-</tr>
-</table>
-
 <table width="100%">
 <tr>
 <td width="33%" valign="top"><h3><a href="https://github.com/requiemdoomed/PhyVision">PhyVision</a></h3><p>A deep-learning system that classifies body physique from a photo into one of four archetypes: Athletic, Normal, Obese and Skinny.</p><p><img src="./badges/PhyVision-lang.svg" alt="top language" /> <img src="./badges/PhyVision-stars.svg" alt="stars" /></p></td>
