@@ -64,7 +64,11 @@ I enjoy exploring unique ideas, tackling complex problems, and diving into resea
     src="https://www.githubstats.tech/api/card?username=requiemdoomed&theme=radical&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=1&show_contributed=1&show_year=0&show_top_repo=0&show_profile=0&show_top_percent=1&contrib_stars=1"
   />
 </a>
+
 <br>
+
+<br>
+
 <picture data-importer="pacman">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/requiemdoomed/requiemdoomed/pacman-output/galaga-contribution-graph-dark.svg?game=galaga">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/requiemdoomed/requiemdoomed/pacman-output/galaga-contribution-graph.svg?game=galaga">
